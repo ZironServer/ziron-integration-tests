@@ -19,21 +19,21 @@
   },
   "homepage": "https://github.com/ZironServer/ziron-integration-tests#readme",
   "dependencies": {
-    "ziron-broker": "9.14.0",
-    "ziron-client": "9.14.0",
-    "ziron-state": "9.14.0",
-    "ziron-worker": "9.14.0"
+    "ziron-broker": "9.15.1",
+    "ziron-client": "9.15.1",
+    "ziron-state": "9.15.1",
+    "ziron-worker": "9.15.1"
   },
   "devDependencies": {
+    "@babel/core": "^7.16.5",
+    "@babel/preset-env": "^7.16.5",
+    "@babel/preset-typescript": "^7.16.5",
     "@types/jest": "^27.0.3",
     "@types/node": "^16.4.13",
+    "babel-jest": "^27.4.5",
     "jest": "^27.4.5",
     "jest-each": "^27.4.2",
     "ts-jest": "^27.1.1",
-    "@babel/core": "^7.16.5",
-    "@babel/preset-env": "^7.16.5",
-    "babel-jest": "^27.4.5",
-    "@babel/preset-typescript": "^7.16.5",
     "typescript": "^4.3.5"
   },
   "overrides": {
